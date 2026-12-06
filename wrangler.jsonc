@@ -8,4 +8,6 @@
     // Pages では暗黙に 404.html を返していたが、Workers では明示が必要
     "not_found_handling": "404-page",
   },
+  // PR ブランチのプレビュー（wrangler preview）に必要。プレビュー専用の設定はないため空にしておく
+  "previews": {},
 }
