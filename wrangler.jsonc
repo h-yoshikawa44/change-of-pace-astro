@@ -1,0 +1,11 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "change-of-pace-astro",
+  "compatibility_date": "2026-12-01",
+  // 完全な静的サイトのため、Worker スクリプトは持たず Static Assets のみで配信する
+  "assets": {
+    "directory": "./dist",
+    // Pages では暗黙に 404.html を返していたが、Workers では明示が必要
+    "not_found_handling": "404-page",
+  },
+}
