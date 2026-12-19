@@ -6,7 +6,7 @@
 
 ## 技術構成
 - TypeScript：6.0.3
-- Node.js：26.13.1
+- Node.js：26.15.1
 - Astro：7.4.7
 - UnoCSS：66.12.0
 
