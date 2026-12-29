@@ -674,5 +674,43 @@
       "image": "https://files.speakerdeck.com/presentations/edb8ef2338ac429186408b306331bccf/slide_0.jpg?41477574",
       "favicon": "https://www.google.com/s2/favicons?sz=256&domain=https://speakerdeck.com"
     }
+  },
+  "2026-12-29-looking-back-2026-tech": {
+    "https://hono.dev/": {
+      "title": "Hono - Web framework built on Web Standards",
+      "description": "Hono is a small, simple, and ultrafast web framework built on Web Standards. It works on Cloudflare Workers, Fastly Compute, Deno, Bun, Vercel, Netlify, AWS Lambda, Lambda@Edge, and Node.js. Fast, but not only fast.",
+      "image": "https://hono.dev/images/hono-title.png",
+      "favicon": "https://www.google.com/s2/favicons?sz=256&domain=https://hono.dev"
+    },
+    "https://zenn.dev/h_yoshikawa0724": {
+      "title": "よしさんのプロフィール",
+      "description": "Web Developer。頭の情報整理がてら記事書いてます。\n（基本的に個人ブログとZennでクロス投稿しています）\nTypeScript / React / Next.js \n※publicationに投稿するのはやめました",
+      "image": "https://lh3.googleusercontent.com/a-/AOh14GiwD5VEHFiHt6l5HHmCq_VAFJtJKmM2kUwebpZx=s250-c",
+      "favicon": "https://www.google.com/s2/favicons?sz=256&domain=https://zenn.dev"
+    },
+    "https://github.com/h-yoshikawa44": {
+      "title": "h-yoshikawa44 - Overview",
+      "description": "Web Developer. TypeScript / React / Next.js. h-yoshikawa44 has 69 repositories available. Follow their code on GitHub.",
+      "image": "https://avatars.githubusercontent.com/u/43331308?v=4?s=400",
+      "favicon": "https://www.google.com/s2/favicons?sz=256&domain=https://github.com"
+    },
+    "https://github.com/h-yoshikawa44/unbind": {
+      "title": "GitHub - h-yoshikawa44/unbind: 英文を分解してそれぞれ翻訳していく Web アプリ（自分専用に作ったもの）",
+      "description": "英文を分解してそれぞれ翻訳していく Web アプリ（自分専用に作ったもの）. Contribute to h-yoshikawa44/unbind development by creating an account on GitHub.",
+      "image": "https://opengraph.githubassets.com/c71cbbe92a550f1d6b5274ce45b317a559410d4d321dbda980ff0e5ee88c4d91/h-yoshikawa44/unbind",
+      "favicon": "https://www.google.com/s2/favicons?sz=256&domain=https://github.com"
+    },
+    "https://viteplus.dev/": {
+      "title": "Vite+",
+      "description": "The Unified Toolchain for the Web",
+      "image": "https://viteplus.dev/og.jpg",
+      "favicon": "https://www.google.com/s2/favicons?sz=256&domain=https://viteplus.dev"
+    },
+    "https://zenn.dev/ashunar0/articles/cc351badf8681c": {
+      "title": "Hono公式の Inertia アダプタが来た！Hono × Inertia × React によるSPA新体験",
+      "description": "",
+      "image": "https://res.cloudinary.com/zenn/image/upload/s--DzlgSaZo--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Hono%25E5%2585%25AC%25E5%25BC%258F%25E3%2581%25AE%2520Inertia%2520%25E3%2582%25A2%25E3%2583%2580%25E3%2583%2597%25E3%2582%25BF%25E3%2581%258C%25E6%259D%25A5%25E3%2581%259F%25EF%25BC%2581Hono%2520%25C3%2597%2520Inertia%2520%25C3%2597%2520React%2520%25E3%2581%25AB%25E3%2582%2588%25E3%2582%258BSPA%25E6%2596%25B0%25E4%25BD%2593%25E9%25A8%2593%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E3%2581%2582%25E3%2581%2595%25E3%2581%25B2%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzZhN2JkYzMxMjIuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+      "favicon": "https://www.google.com/s2/favicons?sz=256&domain=https://zenn.dev"
+    }
   }
 }
